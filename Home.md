@@ -34,3 +34,27 @@ Para usar el ejemplo goose publisher volvemos a la carpeta donde realizamos la m
 `sudo ./goose_publisher_example`  
 Si todo salió bien podemos hacer la captura en wireshark en la maquina anfitrión como se muestra a continuación  
 ![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
+
+## WSL
+**Nota:** Durante la instalación/configuración/uso de WSL pueden ocurrir diferentes problemas los cuales se listaran eventualmente y su posible solución
+### **Paso 1 Instalación de Ubuntu 22 como subsistema de Windows 10**
+Para este paso debemos referirnos a la Microsoft Store y buscar la distribución de Ubuntu que deseamos, en este caso Ubuntu 22, luego de encontrarla simplemente debemos darle en instalar, posterior a ello la abrimos y esperamos que se auto configure
+**Problema** Durante este paso puede ocurrir que después de descargada desde la Microsoft Store el subsistema no se "instale" lo cual puede deberse a que sea necesaria la activación de la virtualización de WSL para lo cual hay dos posibles opciones una es usando el comando en PowerShell con permisos de administrador `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart` el cual se documenta en [Microsoft WSL](https://docs.microsoft.com/en-us/windows/wsl/install-manual) también de forma gráfica podemos intentar entrando en Configuraciones > Aplicaciones > Programas y características (ubicada al lado derecho) > Activar o desactivar las características de Windows En la ventana que aparece seleccionamos Subsistema de Windows para Linux  
+![image](https://user-images.githubusercontent.com/75587152/184174228-e4894f91-d47e-412e-a47e-502be5cac58d.png)  
+Esta solución podemos encontrar su paso a paso en [Solución Gráfica](https://www.makeuseof.com/enable-windows-subsystem-for-linux/)  
+Sin importar la solución empleada debemos reiniciar el equipo
+### **Paso 2 Instalación de Scapy y Yersinia**
+Para la instalación de estas herramientas simplemente debemos correr los siguientes comandos  
+`sudo apt install scapy`  
+`sudo apt install yersinia`  
+### **Paso 3 captura de paquetes con scapy**
+Para que scapy funcione correctamente en el WSL debemos cambiar la versión de la distribución de WSL a WSL2 para lo cual debemos seguir el paso 4 del siguiente enlace [Microsoft WSL](https://docs.microsoft.com/en-us/windows/wsl/install-manual) en el cual instalamos la actualización de WSL, posterior a esto debemos correr el comando en PowerShell `wsl --set-version <Nombre de la distribución> 2` posterior al cambio podremos usar Scapy para la captura de paquetes sin embargo en este momento no escucharemos nada en esta interfaz lógica para lo cual en la configuración del centro de redes y recursos y compartidos y luego en luego en las conexiones de red debemos implementar una conexión puente, esto lo hacemos seleccionando la interfaz vEthernet (WSL) y la interfaz física que queremos escuchar dando clic derecho y luego en conexiones puente  
+![image](https://user-images.githubusercontent.com/75587152/184180763-06d2f806-878c-485e-ab24-d9dfbcbe1c9e.png)  
+**Nota: La selección de la interfaz de WSL debemos seleccionarla en el adaptador puente cada vez que vamos a usar el subsistema**  
+
+Después de este proceso podremos escuchar los paquetes que llegan a esta interfaz física con la que se hace el puente  
+
+**Problema actual**  
+Si bien se ha logrado la escucha, captura y modificación de los paquetes con actualmente cuando estos se envían no están siendo publicados en la red, se cree que el paquete se queda en la interfaz de WSL y no alcanza a llegar al adaptador puente  
+![Captura y modificacion Scapy](https://user-images.githubusercontent.com/75587152/184179902-a57a8827-9e7f-40b1-8617-b3a1d8f065c3.jpeg)
+
