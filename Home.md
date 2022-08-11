@@ -23,8 +23,14 @@ La documentación relacionada a la librería se puede encontrar [libIEC61850](ht
 
 La librería se encuentra en C por lo cual es necesario compilarla antes de su uso, sin embargo antes de compilarla es recomendable que se modifiquen los archivos en C con las configuraciones deseadas en este caso se realizó el cambio en el ejemplo de goose publisher el cual se encuentra en la carpeta de la librería descomprimida **libiec61850-1.5.1/examples/goose_publisher** en el cual modificamos la interfaz que se usará para enviar los mensajes de ejemplo de goose publisher
 ![image](https://user-images.githubusercontent.com/75587152/184151991-f18585af-9a8e-47c4-8790-115b1df2d095.png)  
+Esta modificación del archivo la podemos realizar con el comando `sudo nano <Nombre del archivo>`
 
 Ahora bien para el compilado de la librería y/o de los ejemplos necesitamos el uso de algunas herramientas de Ubuntu tales como GCC y Make las cuales podemos instalar con el paquete de build essentials con el siguiente comando  
 `sudo apt install build-essentials`
 
-Posterior a esta instalación podemos ejecutar `sudo make examples` con el cual compilaremos los ejemplos a su vez podemos compilar la librería con el comando `sudo make` 
+Posterior a esta instalación podemos ejecutar `sudo make examples` con el cual compilaremos los ejemplos a su vez podemos compilar la librería con el comando `sudo make` estos comandos los debemos ejecutar desde la carpeta raíz de la librería.  
+
+Para usar el ejemplo goose publisher volvemos a la carpeta donde realizamos la modificación del archivo y ejecutamos el archivo compilado con el comando  
+`sudo ./goose_publisher_example`  
+Si todo salió bien podemos hacer la captura en wireshark en la maquina anfitrión como se muestra a continuación  
+![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
