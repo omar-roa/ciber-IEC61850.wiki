@@ -13,7 +13,7 @@ Para la configuración de Ubuntu en virtual box si no se es un usuario experimen
  ### **Paso 3 Descarga y compilado de la librería IEC61850:**
 **Nota:** Antes de instalar las herramientas se debe correr el comando `sudo apt update`  
 
-Para la simulación en la maquina virtual se utilizó la librería libIEC61850 de MZ-Automation la cual es open source, la versión utilizada es la 1.5.1 y se descargo el archivo de extensión .tar.gz del repositorio de GitHub en el siguiente enlace [libIEC61850 1.5.1](https://github.com/mz-automation/libiec61850/releases) esto lo podemos realiza con el comando  
+Para la simulación en la maquina virtual se utilizó la librería libIEC61850 de MZ-Automation la cual es open source, la versión utilizada es la 1.5.1 y se descargo el archivo de extensión .tar.gz del repositorio de GitHub en el siguiente enlace [libIEC61850 1.5.1](https://github.com/mz-automation/libiec61850/releases) esto lo podemos realizar con el comando  
 `sudo wget https://github.com/mz-automation/libiec61850/archive/refs/tags/v1.5.1.tar.gz`  
 
 Luego para descomprimirlo podemos usar  
