@@ -21,7 +21,7 @@ Luego para descomprimirlo podemos usar
 
 La documentación relacionada a la librería se puede encontrar [libIEC61850](https://libiec61850.com)  
 
-La librería se encuentra en C por lo cual es necesario compilarla antes de su uso, sin embargo antes de compilarla es recomendable que se modifiquen los archivos en C con las configuraciones deseadas en este caso se realizó el cambio en el ejemplo de goose publisher el cual se encuentra en la carpeta de la librería descomprimida **libiec61850-1.5.1/examples/goose_publisher** en el cual modificamos la interfaz que se usará para enviar los mensajes de ejemplo de goose publisher
+La librería se encuentra en C por lo cual es necesario compilarla antes de su uso, sin embargo antes de compilarla es recomendable que se modifiquen los archivos en C con las configuraciones deseadas en este caso se realizó el cambio en el ejemplo de goose publisher el cual se encuentra en la carpeta de la librería descomprimida **libiec61850-1.5.1/examples/goose_publisher** en el cual modificamos la interfaz que se usará para enviar los mensajes de ejemplo de goose publisher  
 ![image](https://user-images.githubusercontent.com/75587152/184151991-f18585af-9a8e-47c4-8790-115b1df2d095.png)  
 Esta modificación del archivo la podemos realizar con el comando `sudo nano <Nombre del archivo>`
 
