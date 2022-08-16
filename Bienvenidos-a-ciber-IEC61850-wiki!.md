@@ -54,6 +54,6 @@ Para que scapy funcione correctamente en el WSL debemos cambiar la versión de l
 Después de este proceso podremos escuchar los paquetes que llegan a esta interfaz física con la que se hace el puente  
 
 **Problema actual**  
-Si bien se ha logrado la escucha, captura y modificación de los paquetes con actualmente cuando estos se envían no están siendo publicados en la red, se cree que el paquete se queda en la interfaz de WSL y no alcanza a llegar al adaptador puente  
+Si bien se ha logrado la escucha, captura y modificación de los paquetes con Scapy cuando estos se envían no están siendo publicados en la red, se cree que el paquete se queda en la interfaz de WSL y no alcanza a llegar al adaptador puente  
 ![Captura y modificacion Scapy](https://user-images.githubusercontent.com/75587152/184179902-a57a8827-9e7f-40b1-8617-b3a1d8f065c3.jpeg)
 
