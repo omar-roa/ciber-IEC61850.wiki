@@ -1,3 +1,4 @@
+## Step 1: Installation  
 The installed version of Ubuntu server on the virtual box is version 22 which was downloaded from the official Ubuntu website [Ubuntu Downloads](https://ubuntu.com/download/server)
 ![image](https://user-images.githubusercontent.com/75587152/184143250-74466b86-d2fb-4aa5-8693-b6298bc76f75.png)  
 The image shows the exact version installed in the virtual box  
