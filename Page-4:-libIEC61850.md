@@ -17,7 +17,7 @@ This modification of the file can be done with the command  `sudo nano <File nam
 Now for the compilation of the library and / or the examples we need the use of some Ubuntu tools such as GCC and Make which we can install with the build essentials package with the following command  
 `sudo apt install build-essentials`  
 
-After this installation we can run 'sudo make examples' with which we will compile the examples in turn we can compile the library with the command `sudo make` these commands must be executed from the root folder of the library.
+After this installation we can run `sudo make examples` with which we will compile the examples in turn we can compile the library with the command `sudo make` these commands must be executed from the root folder of the library.
 
 ## Step 4: Use
 To use the goose publisher example we return to the folder where we make the modification of the file and execute the compiled file with the command  
