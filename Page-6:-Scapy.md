@@ -1,2 +1,8 @@
 ## **Step 1 Installation**
-For installation in Ubuntu 22 we can run the following command `sudo apt install scapy`  
+For installation in Ubuntu 22 we can run the following command  
+`sudo apt install scapy`  
+
+## **Step 2 Use**  
+It can be used in various ways both "pure" and invoked scapy in a python file
+For its pure use we can write the command `sudp scapy -C`  
+To use scapy methods in a python file we must import it with `import scapy.all as scapy`
