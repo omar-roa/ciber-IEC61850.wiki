@@ -1,0 +1,2 @@
+**Note:** During the installation/configuration/use of WSL different problems may occur which will eventually be listed and their possible solution  
+# Step 1 Install Ubuntu 22 as a Windows 10 subsystem
