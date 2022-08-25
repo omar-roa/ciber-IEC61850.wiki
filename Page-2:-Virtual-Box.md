@@ -1,4 +1,4 @@
- ### **Step 1 installation:** 
+ ### **Step 1 Installation:** 
 The installation of the virtual box is done on Windows 10 the installed version of virtual box is 6.1.34r which can be downloaded at the following link [Oracle Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 ![image](https://user-images.githubusercontent.com/75587152/184142028-69dcf7fc-6160-4168-8a1e-71dbe75b47a0.png)  
 The figure shows the exact version with which we worked  
