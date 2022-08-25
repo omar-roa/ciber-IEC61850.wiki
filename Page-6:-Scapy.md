@@ -11,3 +11,6 @@ For its pure use we can write the command
 
 To use all scapy methods in a python file we must import it with  
 `import scapy.all as scapy`
+
+## **Actual code**
+The actual code can identify and filter the GOOSE messages in this process the packet is modify and we change the status and sequence number, we do this identifying the bytes that use GOOSE to mark this segment, we part of the fact of every message had a date mark and the next is the status and sequence number, these marks are the bytes 84, 85, 86 for date, status and sequence respectively
