@@ -61,7 +61,9 @@ Para la instalación de estas herramientas simplemente debemos correr los siguie
 `sudo apt install yersinia`  
 ### **Paso 3 - Captura de paquetes con Scapy**
 Para que scapy funcione correctamente en el WSL, debemos cambiar la versión de la distribución de WSL a WSL2, para lo cual debemos seguir el paso 4 del siguiente enlace: [Microsoft WSL](https://docs.microsoft.com/en-us/windows/wsl/install-manual), en el cual instalamos la actualización de WSL. 
+
 Posterior a esto debemos correr el siguiente comando en PowerShell: `wsl --set-version <Nombre de la distribución> 2` 
+
 Así, luego de este cambio podremos usar Scapy para la captura de paquetes. Sin embargo, en este momento no escucharemos nada en esta interfaz lógica, para lo cual en la configuración del centro de redes y recursos compartidos, y luego en las conexiones de red debemos implementar una conexión puente, esto lo hacemos seleccionando la interfaz vEthernet (WSL) y la interfaz física que queremos escuchar, haciendo clic derecho y luego clic en conexiones puente, como se muestra en la imagen:  
 ![image](https://user-images.githubusercontent.com/75587152/184180763-06d2f806-878c-485e-ab24-d9dfbcbe1c9e.png)  
 **Nota: La selección de la interfaz de WSL debe hacerse en el adaptador puente cada vez que vayamos a usar el subsistema.**  
