@@ -12,7 +12,7 @@ La versión instalada de Ubuntu server del virtual box es la versión 22, el cua
 En la imagen se muestra la versión exacta instalada en la virtual box:
 ![image](https://user-images.githubusercontent.com/75587152/184143250-74466b86-d2fb-4aa5-8693-b6298bc76f75.png)  
 
-Para la configuración de Ubuntu en virtual box, si no se es un usuario experimentado en la instalación de Ubuntu server, solo seleccionando siguiente será suficiente puesto que no se necesita nada más allá de la configuración inicial, y a su vez para las diferentes herramientas que se usarán, se mencionará su proceso de instalación.
+Para la configuración de Ubuntu en virtual box, si no se es un usuario experimentado en la instalación de Ubuntu server, solo seleccionando siguiente será suficiente puesto que no se necesita nada más allá de la configuración inicial, y a su vez las diferentes herramientas que se usarán mencionarán su proceso de instalación.
  ### **Paso 3 - Descarga y compilado de la librería IEC61850:**
 **Nota:** Antes de instalar las herramientas se debe correr el comando: `sudo apt update`  
 
