@@ -1,11 +1,8 @@
 **Note:** During the installation/configuration/use of WSL different problems may occur which will eventually be listed and their possible solution.  
 ## Step 1 - Install Ubuntu 22 as a Windows 10 subsystem:  
 **Problem:** During this step it may happen that after downloading from the microsoft store the subsystem is not "installed" which may be due to the need to activate WSL virtualization for which there are two possible options: 
-1. Using the command in PowerShell with administrator permissions:  
+1. Using the command in PowerShell with administrator permissions:  `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`, which is documented in: [Microsoft WSL](https://docs.microsoft.com/en-us/windows/wsl/install-manual)  
 
-`dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`  
-
-which is documented in: [Microsoft WSL](https://docs.microsoft.com/en-us/windows/wsl/install-manual)  
 2. Also graphically we can try by entering Settings > Applications > Programs and Features (located on the right side) > Activate or deactivate Windows features.
 
 In the window that appears we select Windows Subsystem for Linux, as shown in the following image:
