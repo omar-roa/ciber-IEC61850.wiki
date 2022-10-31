@@ -1,5 +1,5 @@
 **Note:** Before installing the tools you must run the command: `sudo apt update`  
-## Step 1- Download:
+## Step 1 - Download:
 For the simulation in the virtual machine was used the libIEC61850 library of MZ-Automation which is open source, the version used is 1.5.1 and the extension file .tar.gz from the GitHub repository was downloaded at the following link: [libIEC61850 1.5.1](https://github.com/mz-automation/libiec61850/releases). 
 
 This can be done with the command:  
