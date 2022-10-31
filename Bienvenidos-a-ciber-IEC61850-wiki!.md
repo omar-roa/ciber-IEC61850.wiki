@@ -42,7 +42,7 @@ Si todo salió bien, se puede hacer la captura en wireshark en la máquina anfit
 
 ![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
 
-## WSL
+## 2. WSL
 **Nota:** Durante la instalación/configuración/uso de WSL pueden ocurrir diferentes problemas los cuales se listaran eventualmente, además de su posible solución.
 ### **Paso 1 - Instalación de Ubuntu 22 como subsistema de Windows 10:**
 Para este paso debemos referirnos a la Microsoft Store y buscar la distribución de Ubuntu que deseamos, en este caso Ubuntu 22, luego de encontrarla simplemente debemos darle en instalar, posterior a ello la abrimos y esperamos a que se auto configure. 
