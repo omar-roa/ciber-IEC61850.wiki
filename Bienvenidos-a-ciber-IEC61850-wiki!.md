@@ -5,18 +5,18 @@ La instalación del virtual box se hace sobre Windows 10 y la versión instalada
 En la figura se muestra la versión exacta con la cual se trabajó:
 ![image](https://user-images.githubusercontent.com/75587152/184142028-69dcf7fc-6160-4168-8a1e-71dbe75b47a0.png)  
 
-Además, en la configuración de la virtual box, para el posterior montaje de Ubuntu 22 se recomienda seleccionar un VHD reservado dinámicamente de al menos 50 GB y a su vez en la asignación de la RAM se recomienda al menos 4 GB.
+Además, en la configuración del virtual box, para el posterior montaje de Ubuntu 22 se recomienda seleccionar un VHD reservado dinámicamente de al menos 50 GB y a su vez en la asignación de la RAM se recomienda al menos 4 GB.
  ### **Paso 2 - Ubuntu 22:**
 La versión instalada de Ubuntu server del virtual box es la versión 22, el cual se descargó desde la página oficial de Ubuntu en el siguiente enlace: [Downloads Ubuntu](https://ubuntu.com/download/server)
 
-En la imagen se muestra la versión exacta instalada en la virtual box:
+En la imagen se muestra la versión exacta instalada en el virtual box:
 ![image](https://user-images.githubusercontent.com/75587152/184143250-74466b86-d2fb-4aa5-8693-b6298bc76f75.png)  
 
 Para la configuración de Ubuntu en virtual box, si no se es un usuario experimentado en la instalación de Ubuntu server, solo seleccionando siguiente será suficiente puesto que no se necesita nada más allá de la configuración inicial, y a su vez las diferentes herramientas que se usarán mencionarán su proceso de instalación.
  ### **Paso 3 - Descarga y compilado de la librería IEC61850:**
 **Nota:** Antes de instalar las herramientas se debe correr el comando: `sudo apt update`  
 
-Para la simulación en la maquina virtual se utilizó la librería libIEC61850 de MZ-Automation, la cual es open source, la versión utilizada es la 1.5.1 y se descargó el archivo de extensión .tar.gz del repositorio de GitHub en el siguiente enlace: [libIEC61850 1.5.1](https://github.com/mz-automation/libiec61850/releases), esto se puede realizar con el comando:  
+Para la simulación en la máquina virtual se utilizó la librería libIEC61850 de MZ-Automation, la cual es open source, la versión utilizada es la 1.5.1 y se descargó el archivo de extensión .tar.gz del repositorio de GitHub en el siguiente enlace: [libIEC61850 1.5.1](https://github.com/mz-automation/libiec61850/releases), esto se puede realizar con el comando:  
 `sudo wget https://github.com/mz-automation/libiec61850/archive/refs/tags/v1.5.1.tar.gz`  
 
 Luego para descomprimirlo se puede usar el comando:  
@@ -43,7 +43,7 @@ Si todo salió bien, se puede hacer la captura en wireshark en la máquina anfit
 ![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
 
 ## 2. WSL
-**Nota:** Durante la instalación/configuración/uso de WSL pueden ocurrir diferentes problemas los cuales se listaran eventualmente, además de su posible solución.
+**Nota:** Durante la instalación/configuración/uso de WSL pueden ocurrir diferentes problemas los cuales se listarán eventualmente, además de su posible solución.
 ### **Paso 1 - Instalación de Ubuntu 22 como subsistema de Windows 10:**
 Para este paso debemos referirnos a la Microsoft Store y buscar la distribución de Ubuntu que deseamos, en este caso Ubuntu 22, luego de encontrarla simplemente debemos darle en instalar, posterior a ello la abrimos y esperamos a que se auto configure. 
  
