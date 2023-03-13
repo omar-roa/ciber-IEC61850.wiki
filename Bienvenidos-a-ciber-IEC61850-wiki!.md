@@ -38,7 +38,7 @@ Posterior a esta instalación, se puede ejecutar el comando `sudo make examples`
 Para usar el ejemplo goose publisher, se debe volver a la carpeta donde se realizó la modificación del archivo y se ejecuta el archivo compilado con el comando:  
 `sudo ./goose_publisher_example`  
 
-Si todo salió bien (No logré realizar este paso), se puede hacer la captura en wireshark en la máquina anfitrión como se muestra en la imagen a continuación:  
+Si todo salió bien _**(No logré realizar este paso)**_, se puede hacer la captura en wireshark en la máquina anfitrión como se muestra en la imagen a continuación:  
 
 ![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
 
