@@ -31,14 +31,14 @@ Por otro lado, la librería se encuentra en C, por lo cual es necesario compilar
 Esta modificación del archivo se puede realizar con el comando: `sudo nano <Nombre del archivo>`
 
 Ahora bien, para el compilado de la librería y/o de los ejemplos, se necesita del uso de algunas herramientas de Ubuntu, tales como **GCC** y **Make**, las cuales se pueden instalar con el paquete de build essentials con el siguiente comando:  
-`sudo apt install build-essentials`
+`sudo apt install build-essential`
 
 Posterior a esta instalación, se puede ejecutar el comando `sudo make examples` con el cual se compilarán los ejemplos. A su vez se puede compilar la librería con el comando `sudo make`. *Estos comandos se deben ejecutar desde la carpeta raíz de la librería.*  
 
 Para usar el ejemplo goose publisher, se debe volver a la carpeta donde se realizó la modificación del archivo y se ejecuta el archivo compilado con el comando:  
 `sudo ./goose_publisher_example`  
 
-Si todo salió bien _**(No logré realizar este paso)**_, se puede hacer la captura en wireshark en la máquina anfitrión como se muestra en la imagen a continuación:  
+Si todo salió bien , se puede hacer la captura en wireshark en la máquina anfitrión como se muestra en la imagen a continuación (recuerde configurar la tarjeta de red de la máquina virtual en modo "Adaptador: Sólo Anfitrión" mediante la ruta Máquina > Configuración > Red > Conectado a):  
 
 ![image](https://user-images.githubusercontent.com/75587152/184157834-eda64709-be51-424d-854d-1ca35ff27564.png)
 
@@ -64,7 +64,7 @@ Para que scapy funcione correctamente en el WSL, debemos cambiar la versión de 
 
 Posterior a esto debemos correr el siguiente comando en PowerShell: `wsl --set-version <Nombre de la distribución> 2` 
 
-Así, luego de este cambio podremos usar Scapy para la captura de paquetes. Sin embargo, en este momento no escucharemos nada en esta interfaz lógica, para lo cual en la configuración del centro de redes y recursos compartidos, y luego en las conexiones de red debemos implementar una conexión puente, esto lo hacemos seleccionando la interfaz vEthernet (WSL) y la interfaz física que queremos escuchar, haciendo clic derecho y luego clic en conexiones puente, como se muestra en la imagen:
+Así, luego de este cambio podremos usar Scapy ({Corregir:} Cómo se hace la captura en scapy) para la captura de paquetes. Sin embargo, en este momento no escucharemos nada en esta interfaz lógica, para lo cual en la configuración del centro de redes y recursos compartidos, y luego en las conexiones de red debemos implementar una conexión puente, esto lo hacemos seleccionando la interfaz vEthernet (WSL) y la interfaz física que queremos escuchar, haciendo clic derecho y luego clic en conexiones puente, como se muestra en la imagen:
   
 ![image](https://user-images.githubusercontent.com/75587152/184180763-06d2f806-878c-485e-ab24-d9dfbcbe1c9e.png)  
 **Nota: La selección de la interfaz de WSL debe hacerse en el adaptador puente cada vez que vayamos a usar el subsistema.**  
