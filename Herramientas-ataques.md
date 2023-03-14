@@ -9,7 +9,7 @@ Antes de instalar cualquier herramienta en Ubuntu se debe correr `sudo apt updat
 Para su instalación en Ubuntu 22 podemos ejecutar el comando: `sudo apt install scapy`
 ### **Uso:**  
 Se puede usar de diversas formas, tanto scapy "puro" como invocado en un archivo de Python.
-- Para su uso puro, podemos escribir el comando: `sudp scapy -C`  
+- Para su uso puro, podemos escribir el comando: `sudo scapy -C`  
 - Para usar los métodos de scapy en un archivo Python, debemos importarlo con `import scapy.all as scapy`
 
 # 2. Yersinia
